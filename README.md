@@ -49,7 +49,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 | | | |
 |:--|:--|:--|
 | **16** repositories | **114** commits this year | **753** contributions |
-| **5** day streak | **8** day best | **18** months building |
+| **5** day streak | **8** day best | **19** months building |
 | **6** stars | **5** followers | **12** PRs |
 <!-- SNAPSHOT:END -->
 
@@ -138,9 +138,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=fbf3e181" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=be70d731" />
-  <img src="assets/stats-dark.svg?v=fbf3e181" alt="Activity summary" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=19292d3c" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=da33f9da" />
+  <img src="assets/stats-dark.svg?v=19292d3c" alt="Activity summary" width="49%" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg?v=1e8fb73f" />
@@ -154,9 +154,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
   <img src="assets/streak-dark.svg?v=0c647cb9" alt="Contribution streak" width="49%" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=cffd0243" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/trophies-light.svg?v=045ee87f" />
-  <img src="assets/trophies-dark.svg?v=cffd0243" alt="Milestones" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=d60cb478" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/trophies-light.svg?v=3e36e72d" />
+  <img src="assets/trophies-dark.svg?v=d60cb478" alt="Milestones" width="49%" />
 </picture>
 
 <picture>
@@ -240,7 +240,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <br/><br/>
 
 <!-- UPDATED:START -->
-<sub>Cards regenerated automatically &#183; last run **29 Nov 2026, 03:41 UTC**</sub>
+<sub>Cards regenerated automatically &#183; last run **29 Nov 2026, 13:16 UTC**</sub>
 <!-- UPDATED:END -->
 
 </div>
