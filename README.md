@@ -49,7 +49,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 | | | |
 |:--|:--|:--|
 | **16** repositories | **114** commits this year | **902** contributions |
-| **7** day streak | **8** day best | **19** months building |
+| **0** day streak | **8** day best | **19** months building |
 | **6** stars | **5** followers | **12** PRs |
 <!-- SNAPSHOT:END -->
 
@@ -138,9 +138,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=f9089a74" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=a3ea73c9" />
-  <img src="assets/stats-dark.svg?v=f9089a74" alt="Activity summary" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=f371d8a6" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=e51bb927" />
+  <img src="assets/stats-dark.svg?v=f371d8a6" alt="Activity summary" width="49%" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg?v=1e8fb73f" />
@@ -149,9 +149,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=d0bae7db" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg?v=eeaa340f" />
-  <img src="assets/streak-dark.svg?v=d0bae7db" alt="Contribution streak" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=ce904061" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg?v=e9a985fb" />
+  <img src="assets/streak-dark.svg?v=ce904061" alt="Contribution streak" width="49%" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=d60cb478" />
@@ -160,9 +160,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg?v=b672470f" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg?v=6d598d40" />
-  <img src="assets/heatmap-dark.svg?v=b672470f" alt="Contribution graph" width="96%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg?v=b05a39c5" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg?v=7862e581" />
+  <img src="assets/heatmap-dark.svg?v=b05a39c5" alt="Contribution graph" width="96%" />
 </picture>
 
 </div>
@@ -240,7 +240,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <br/><br/>
 
 <!-- UPDATED:START -->
-<sub>Cards regenerated automatically &#183; last run **01 Dec 2026, 06:44 UTC**</sub>
+<sub>Cards regenerated automatically &#183; last run **02 Dec 2026, 04:20 UTC**</sub>
 <!-- UPDATED:END -->
 
 </div>
