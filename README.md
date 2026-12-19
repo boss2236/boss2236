@@ -160,9 +160,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg?v=bd799854" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg?v=bcc257f2" />
-  <img src="assets/heatmap-dark.svg?v=bd799854" alt="Contribution graph" width="96%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg?v=f0aa6f82" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg?v=25747107" />
+  <img src="assets/heatmap-dark.svg?v=f0aa6f82" alt="Contribution graph" width="96%" />
 </picture>
 
 </div>
@@ -240,7 +240,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <br/><br/>
 
 <!-- UPDATED:START -->
-<sub>Cards regenerated automatically &#183; last run **18 Dec 2026, 02:12 UTC**</sub>
+<sub>Cards regenerated automatically &#183; last run **19 Dec 2026, 04:59 UTC**</sub>
 <!-- UPDATED:END -->
 
 </div>
