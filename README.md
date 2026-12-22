@@ -154,9 +154,9 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
   <img src="assets/streak-dark.svg?v=38586e48" alt="Contribution streak" width="49%" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=d60cb478" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/trophies-light.svg?v=3e36e72d" />
-  <img src="assets/trophies-dark.svg?v=d60cb478" alt="Milestones" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=68f097c8" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/trophies-light.svg?v=b7d35b89" />
+  <img src="assets/trophies-dark.svg?v=68f097c8" alt="Milestones" width="49%" />
 </picture>
 
 <picture>
@@ -240,7 +240,7 @@ Right now that's a **fully automated e-commerce platform**, built end to end on 
 <br/><br/>
 
 <!-- UPDATED:START -->
-<sub>Cards regenerated automatically &#183; last run **22 Dec 2026, 03:52 UTC**</sub>
+<sub>Cards regenerated automatically &#183; last run **22 Dec 2026, 19:14 UTC**</sub>
 <!-- UPDATED:END -->
 
 </div>
